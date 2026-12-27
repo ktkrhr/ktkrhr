@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ktkrhr's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 13, Total Commits  (last year) : 1096, Total PRs: 396, Total Issues: 203, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 13, Total Commits  (last year) : 1089, Total PRs: 399, Total Issues: 203, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.86959765696234;
+        stroke-dashoffset: 87.8983462666054;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >396</text>
+      >399</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
